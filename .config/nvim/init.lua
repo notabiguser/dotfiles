@@ -1,11 +1,11 @@
-vim.opt.number = true           -- Номера строк
-vim.opt.relativenumber = true   -- Относительные номера (удобно для перемещения)
-vim.opt.tabstop = 4             -- Ширина табуляции
-vim.opt.shiftwidth = 4          -- Ширина отступа
-vim.opt.expandtab = true        -- Превращать табы в пробелы
-vim.opt.smartindent = true      -- Умные отступы
-vim.opt.termguicolors = true    -- Поддержка 24-битного цвета
-vim.opt.cursorline = true       -- Подсветка строки, где находится курсор
+vim.opt.number = true
+vim.opt.relativenumber = true
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.expandtab = true
+vim.opt.smartindent = true
+vim.opt.termguicolors = true
+vim.opt.cursorline = true
 vim.opt.mouse = "a"
 vim.opt.clipboard = "unnamedplus"
 vim.opt.wrap = true
@@ -13,7 +13,7 @@ vim.opt.smoothscroll = true -- Enable smooth scrolling
 vim.opt.scrolloff = 8 -- Minimum number of screen lines to keep above and below the cursor
 vim.opt.updatetime = 50 -- Faster CursorHold events
 
--- Убрать "How-to disable mouse" из контекстного меню
+-- Remove "How-to disable mouse"
 vim.cmd([[
     aunmenu PopUp.How-to\ disable\ mouse
     aunmenu PopUp.-2-
