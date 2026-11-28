@@ -34,34 +34,6 @@ vim.cmd([[
 
 vim.keymap.set('n', '<C-c>', '<Esc>', { noremap = true, silent = true })
 
--- print(" ")
-
--- ===================================================
--- 🚫 There are no arrowkeys for you anymore -- enjoy.
--- ===================================================
-
-local arrows = { "<Up>", "<Down>", "<Left>", "<Right>" }
-local modes = { "n", "i", "v" }
-
--- Список саркастичных приговоров
-local roasts = {
-    "Стрелочки? В моём Vim'е? Не думаю.",
-    "Используй hjkl, воин клавиатуры!",
-    "Ты серьёзно? Это же Vim, а не Notepad!",
-    "Стрелки отключены. Добро пожаловать в 1976 год.",
-    "Эта клавиша забанена пожизненно. Обжалованию не подлежит.",
-    "🖕", 
-}
-
-for _, mode in ipairs(modes) do
-  for _, key in ipairs(arrows) do
-    vim.keymap.set(mode, key, function()
-      local msg = roasts[math.random(#roasts)]
-      vim.notify(msg, vim.log.levels.WARN, { title = "🖕 Стрелочки запрещены" })
-    end, { noremap = true, silent = true })
-  end
-end
-
 -- ========================================
 -- Plugins
 -- ========================================
