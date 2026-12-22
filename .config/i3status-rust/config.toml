@@ -48,8 +48,11 @@ driver = "sysfs"
 [[block]]
 block = "keyboard_layout"
 driver = "sway"
+[block.mappings]
+"English (US)" = "ENG"
+"Russian (N/A)" = "RUS"
 
 [[block]]
 block = "time"
 interval = 60
-format = " $timestamp.datetime(f:'%b %d-%a %I:%M %p')"
+format = " $timestamp.datetime(f:'%a %b %d %I:%M %p')"
