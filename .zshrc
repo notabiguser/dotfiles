@@ -2,11 +2,6 @@
 export LANG="en_US.UTF-8"
 export EDITOR=nvim VISUAL=nvim
 
-if [[ -n $XDG_RUNTIME_DIR ]]; then
-  export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
-  export DOCKER_HOST="unix://$XDG_RUNTIME_DIR/docker.sock"
-fi
-
 # Oh My Zsh handles completion setup and caching.
 export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="eastwood"
